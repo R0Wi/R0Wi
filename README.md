@@ -2,14 +2,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside. (1 day ago)
-- [R0Wi/stiebel-eltron-heatpump-gateway](https://github.com/R0Wi/stiebel-eltron-heatpump-gateway) - REST API gateway for Stiebel Eltron heat pumps — expose serial protocol over HTTP for openHAB, Home Assistant, and beyond. (2 days ago)
-- [DHBW-VS-Vert-Sys/S3VL05-Frontend](https://github.com/DHBW-VS-Vert-Sys/S3VL05-Frontend) - Repo zu S3 VL05: Frontend in verteilten Systemen (6 days ago)
-- [R0Wi/mcp-gateway](https://github.com/R0Wi/mcp-gateway) - A lightweight, self-hosted MCP aggregator gateway (1 week ago)
-- [DHBW-VS-Vert-Sys/S3VL04-Datenbanken](https://github.com/DHBW-VS-Vert-Sys/S3VL04-Datenbanken) - Repo zu S3 VL04: Übungen zu MySQL und MongoDB (1 week ago)
-- [DHBW-VS-Vert-Sys/S3VL03-MQTT](https://github.com/DHBW-VS-Vert-Sys/S3VL03-MQTT) - Repo zu S3 VL03: Mqtt Übung (2 weeks ago)
+- [R0Wi/mcp-gateway](https://github.com/R0Wi/mcp-gateway) - A lightweight, self-hosted MCP aggregator gateway (1 day ago)
+- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside. (2 days ago)
+- [R0Wi/stiebel-eltron-heatpump-gateway](https://github.com/R0Wi/stiebel-eltron-heatpump-gateway) - REST API gateway for Stiebel Eltron heat pumps — expose serial protocol over HTTP for openHAB, Home Assistant, and beyond. (1 week ago)
+- [DHBW-VS-Vert-Sys/S3VL05-Frontend](https://github.com/DHBW-VS-Vert-Sys/S3VL05-Frontend) - Repo zu S3 VL05: Frontend in verteilten Systemen (1 week ago)
+- [DHBW-VS-Vert-Sys/S3VL04-Datenbanken](https://github.com/DHBW-VS-Vert-Sys/S3VL04-Datenbanken) - Repo zu S3 VL04: Übungen zu MySQL und MongoDB (2 weeks ago)
+- [DHBW-VS-Vert-Sys/S3VL03-MQTT](https://github.com/DHBW-VS-Vert-Sys/S3VL03-MQTT) - Repo zu S3 VL03: Mqtt Übung (3 weeks ago)
 - [R0Wi/oauth-client-tester](https://github.com/R0Wi/oauth-client-tester) - OAuth Client Tester Application based on FastAPI (1 month ago)
-- [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images) (1 month ago)
+- [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images) (2 months ago)
 - [R0Wi-DEV/workflow_ocr_backend](https://github.com/R0Wi-DEV/workflow_ocr_backend) - Alternative backend for https://github.com/R0Wi-DEV/workflow_ocr (2 months ago)
 - [R0Wi/ESP32-Led-Strip](https://github.com/R0Wi/ESP32-Led-Strip) -  (4 months ago)
 
@@ -28,22 +28,22 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [nextcloud/server](https://github.com/nextcloud/server) ([v33.0.11](https://github.com/nextcloud/server/releases/tag/v33.0.11), 3 days ago) - ☁️ Nextcloud server, a safe home for all your data
-- [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) ([v1.35.0](https://github.com/nextcloud/files_photospheres/releases/tag/v1.35.0), 1 month ago) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images)
-- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) ([v1.35.0](https://github.com/R0Wi-DEV/workflow_ocr/releases/tag/v1.35.0), 1 month ago) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside.
+- [nextcloud/server](https://github.com/nextcloud/server) ([v33.0.11](https://github.com/nextcloud/server/releases/tag/v33.0.11), 1 week ago) - ☁️ Nextcloud server, a safe home for all your data
+- [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) ([v1.35.0](https://github.com/nextcloud/files_photospheres/releases/tag/v1.35.0), 2 months ago) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images)
+- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) ([v1.35.0](https://github.com/R0Wi-DEV/workflow_ocr/releases/tag/v1.35.0), 2 months ago) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside.
 - [R0Wi-DEV/workflow_ocr_backend](https://github.com/R0Wi-DEV/workflow_ocr_backend) ([v1.35.0](https://github.com/R0Wi-DEV/workflow_ocr_backend/releases/tag/v1.35.0), 2 months ago) - Alternative backend for https://github.com/R0Wi-DEV/workflow_ocr
 - [nextcloud/documentation](https://github.com/nextcloud/documentation) ([v34.0.0](https://github.com/nextcloud/documentation/releases/tag/v34.0.0), 5 months ago) - 📘 Nextcloud documentation
-- [R0Wi/nextcloud-appstore-push-action](https://github.com/R0Wi/nextcloud-appstore-push-action) ([v1.0.5](https://github.com/R0Wi/nextcloud-appstore-push-action/releases/tag/v1.0.5), 5 months ago) - Automatically publishes a new app version in the Nextcloud appstore after you created a new Github release
+- [R0Wi/nextcloud-appstore-push-action](https://github.com/R0Wi/nextcloud-appstore-push-action) ([v1.0.5](https://github.com/R0Wi/nextcloud-appstore-push-action/releases/tag/v1.0.5), 6 months ago) - Automatically publishes a new app version in the Nextcloud appstore after you created a new Github release
 - [nextcloud/app_api](https://github.com/nextcloud/app_api) ([v3.2.0](https://github.com/nextcloud/app_api/releases/tag/v3.2.0), 2 years ago) - Nextcloud AppAPI
 
 #### ⭐ Recent Stars
 
-- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (3 weeks ago)
+- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (4 weeks ago)
 - [H2CK/oidc](https://github.com/H2CK/oidc) - OpenID Connect App for Nextcloud (1 month ago)
-- [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) - Wireshark-MCP，Give your AI assistant a packet analyzer. Drop a .pcap file, ask questions in plain English — get answers backed by real tshark data. (1 month ago)
-- [mjbvz/vscode-github-markdown-preview-style](https://github.com/mjbvz/vscode-github-markdown-preview-style) - VS Code extension that changes the built-in markdown preview to match Github's styling (8 months ago)
-- [langflow-ai/langflow](https://github.com/langflow-ai/langflow) - Langflow is a powerful tool for building and deploying AI-powered agents and workflows. (8 months ago)
-- [github/copilot-sdk](https://github.com/github/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services (9 months ago)
+- [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) - Wireshark-MCP，Give your AI assistant a packet analyzer. Drop a .pcap file, ask questions in plain English — get answers backed by real tshark data. (2 months ago)
+- [mjbvz/vscode-github-markdown-preview-style](https://github.com/mjbvz/vscode-github-markdown-preview-style) - VS Code extension that changes the built-in markdown preview to match Github's styling (9 months ago)
+- [langflow-ai/langflow](https://github.com/langflow-ai/langflow) - Langflow is a powerful tool for building and deploying AI-powered agents and workflows. (9 months ago)
+- [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services (10 months ago)
 - [SylphxAI/anymd](https://github.com/SylphxAI/anymd) - Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key. (10 months ago)
 - [un1t/appimage-desktop-entry](https://github.com/un1t/appimage-desktop-entry) -  (1 year ago)
 - [joohoi/acme-dns-certbot-joohoi](https://github.com/joohoi/acme-dns-certbot-joohoi) - Certbot client hook for acme-dns (2 years ago)
