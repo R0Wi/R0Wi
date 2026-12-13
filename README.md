@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside. (today)
-- [DHBW-VS-Vert-Sys/S3VL06-Frontend-Framework-Svelte](https://github.com/DHBW-VS-Vert-Sys/S3VL06-Frontend-Framework-Svelte) - Repo zu S3 VL06: Frontend Framework Svelte (1 week ago)
-- [R0Wi/mcp-gateway](https://github.com/R0Wi/mcp-gateway) - A lightweight, self-hosted MCP aggregator gateway (2 weeks ago)
-- [R0Wi/stiebel-eltron-heatpump-gateway](https://github.com/R0Wi/stiebel-eltron-heatpump-gateway) - REST API gateway for Stiebel Eltron heat pumps — expose serial protocol over HTTP for openHAB, Home Assistant, and beyond. (3 weeks ago)
-- [DHBW-VS-Vert-Sys/S3VL05-Frontend](https://github.com/DHBW-VS-Vert-Sys/S3VL05-Frontend) - Repo zu S3 VL05: Frontend in verteilten Systemen (3 weeks ago)
+- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside. (1 day ago)
+- [DHBW-VS-Vert-Sys/S3VL06-Frontend-Framework-Svelte](https://github.com/DHBW-VS-Vert-Sys/S3VL06-Frontend-Framework-Svelte) - Repo zu S3 VL06: Frontend Framework Svelte (2 weeks ago)
+- [R0Wi/mcp-gateway](https://github.com/R0Wi/mcp-gateway) - A lightweight, self-hosted MCP aggregator gateway (3 weeks ago)
+- [R0Wi/stiebel-eltron-heatpump-gateway](https://github.com/R0Wi/stiebel-eltron-heatpump-gateway) - REST API gateway for Stiebel Eltron heat pumps — expose serial protocol over HTTP for openHAB, Home Assistant, and beyond. (1 month ago)
+- [DHBW-VS-Vert-Sys/S3VL05-Frontend](https://github.com/DHBW-VS-Vert-Sys/S3VL05-Frontend) - Repo zu S3 VL05: Frontend in verteilten Systemen (1 month ago)
 - [DHBW-VS-Vert-Sys/S3VL04-Datenbanken](https://github.com/DHBW-VS-Vert-Sys/S3VL04-Datenbanken) - Repo zu S3 VL04: Übungen zu MySQL und MongoDB (1 month ago)
 - [DHBW-VS-Vert-Sys/S3VL03-MQTT](https://github.com/DHBW-VS-Vert-Sys/S3VL03-MQTT) - Repo zu S3 VL03: Mqtt Übung (1 month ago)
 - [R0Wi/oauth-client-tester](https://github.com/R0Wi/oauth-client-tester) - OAuth Client Tester Application based on FastAPI (2 months ago)
 - [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images) (2 months ago)
-- [R0Wi-DEV/workflow_ocr_backend](https://github.com/R0Wi-DEV/workflow_ocr_backend) - Alternative backend for https://github.com/R0Wi-DEV/workflow_ocr (2 months ago)
+- [R0Wi-DEV/workflow_ocr_backend](https://github.com/R0Wi-DEV/workflow_ocr_backend) - Alternative backend for https://github.com/R0Wi-DEV/workflow_ocr (3 months ago)
 
 #### 🌱 My latest projects
 
@@ -28,11 +28,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [nextcloud/server](https://github.com/nextcloud/server) ([v33.0.12rc1](https://github.com/nextcloud/server/releases/tag/v33.0.12rc1), 3 days ago) - ☁️ Nextcloud server, a safe home for all your data
+- [nextcloud/server](https://github.com/nextcloud/server) ([v35.0.4](https://github.com/nextcloud/server/releases/tag/v35.0.4), 3 days ago) - ☁️ Nextcloud server, a safe home for all your data
+- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) ([v1.35.2](https://github.com/R0Wi-DEV/workflow_ocr/releases/tag/v1.35.2), 3 days ago) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside.
 - [nextcloud/files_photospheres](https://github.com/nextcloud/files_photospheres) ([v1.35.0](https://github.com/nextcloud/files_photospheres/releases/tag/v1.35.0), 2 months ago) - Nextcloud app for viewing Google PhotoSphere 360° images (panorama-images)
-- [R0Wi-DEV/workflow_ocr](https://github.com/R0Wi-DEV/workflow_ocr) ([v1.35.0](https://github.com/R0Wi-DEV/workflow_ocr/releases/tag/v1.35.0), 2 months ago) - This is a Nextcloud Workflow App which enables you to process files via OCR on serverside.
 - [R0Wi-DEV/workflow_ocr_backend](https://github.com/R0Wi-DEV/workflow_ocr_backend) ([v1.35.0](https://github.com/R0Wi-DEV/workflow_ocr_backend/releases/tag/v1.35.0), 3 months ago) - Alternative backend for https://github.com/R0Wi-DEV/workflow_ocr
-- [nextcloud/documentation](https://github.com/nextcloud/documentation) ([v34.0.0](https://github.com/nextcloud/documentation/releases/tag/v34.0.0), 5 months ago) - 📘 Nextcloud documentation
+- [nextcloud/documentation](https://github.com/nextcloud/documentation) ([v34.0.0](https://github.com/nextcloud/documentation/releases/tag/v34.0.0), 6 months ago) - 📘 Nextcloud documentation
 - [R0Wi/nextcloud-appstore-push-action](https://github.com/R0Wi/nextcloud-appstore-push-action) ([v1.0.5](https://github.com/R0Wi/nextcloud-appstore-push-action/releases/tag/v1.0.5), 6 months ago) - Automatically publishes a new app version in the Nextcloud appstore after you created a new Github release
 
 #### ⭐ Recent Stars
